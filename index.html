@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tectamusdesigns | 3D Visualization Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+</head>
+<body class="dark-theme">
+
+    <div class="custom-cursor"></div>
+
+    <nav class="glass-nav">
+        <div class="logo">TECTAMUS<span>DESIGNS</span></div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" aria-label="Switch Theme">
+                <div class="sun-moon"></div>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-wrapper">
+                <h1 class="glitch-title">TECTAMUS<span>DESIGNS</span></h1>
+                <p class="hero-sub">PRECISE 3D MODELING & DIGITAL CRAFT</p>
+                <div class="scroll-down"><span></span></div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="content-wide">
+                <div class="about-flex">
+                    <div class="about-text">
+                        <h2 class="reveal-text">We build what hasn't <br>been built yet.</h2>
+                        <p>Tectamusdesigns is a specialized studio focusing on high-fidelity 3D assets, architectural visualization, and motion. We bridge the gap between technical engineering and artistic beauty.</p>
+                    </div>
+                    <div class="stats">
+                        <div class="stat-item"><strong>150+</strong><span>Renders</span></div>
+                        <div class="stat-item"><strong>100%</strong><span>Precision</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section-dark">
+            <div class="portfolio-grid">
+                <div class="work-card">
+                    <div class="work-media">
+                        <img src="assets/render1.jpg" alt="Industrial Design">
+                    </div>
+                    <div class="work-info">
+                        <h3>Automotive Study</h3>
+                        <span>3D Visualization</span>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-media">
+                        <video loop muted playsinline src="assets/video1.mp4"></video>
+                    </div>
+                    <div class="work-info">
+                        <h3>Fluid Simulation</h3>
+                        <span>Motion Graphics</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="model-showcase">
+                <model-viewer 
+                    src="assets/model.glb" 
+                    auto-rotate 
+                    camera-controls 
+                    shadow-intensity="2" 
+                    exposure="0.8">
+                </model-viewer>
+                <div class="viewer-tag">INTERACTIVE VIEWER</div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="contact-box">
+                <h2>Ready to start?</h2>
+                <form id="tectamus-form" action="https://formspree.io/f/YOUR_ID" method="POST">
+                    <div class="input-group">
+                        <input type="text" name="name" placeholder="Name" required>
+                        <input type="email" name="email" placeholder="Email" required>
+                    </div>
+                    <textarea name="message" placeholder="Describe your project" rows="5"></textarea>
+                    <button type="submit" class="submit-btn">SEND MESSAGE</button>
+                    <div id="status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tectamusdesigns. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
